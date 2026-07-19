@@ -1,0 +1,6 @@
+Attack,"Malicious share, full (\%)","Malicious share, no incentive (\%)","Reward suppression, full (\%)","Reward suppression, no incentive (\%)",Honest reward retention
+targeted_backdoor,10.41 $\pm$ 3.07,30.00 $\pm$ 0.00,72.64 $\pm$ 9.18,0.00 $\pm$ 0.00,1.280 $\pm$ 0.044
+model_poisoning,14.67 $\pm$ 7.74,30.00 $\pm$ 0.00,58.10 $\pm$ 24.72,0.00 $\pm$ 0.00,1.219 $\pm$ 0.111
+feature_noise,28.78 $\pm$ 4.75,30.00 $\pm$ 0.00,4.49 $\pm$ 22.51,0.00 $\pm$ 0.00,1.017 $\pm$ 0.068
+free_riding,21.65 $\pm$ 6.89,30.00 $\pm$ 0.00,33.63 $\pm$ 27.03,-0.00 $\pm$ 0.00,1.119 $\pm$ 0.098
+label_flip,1.94 $\pm$ 4.19,30.00 $\pm$ 0.00,95.02 $\pm$ 10.80,0.00 $\pm$ 0.00,1.401 $\pm$ 0.060

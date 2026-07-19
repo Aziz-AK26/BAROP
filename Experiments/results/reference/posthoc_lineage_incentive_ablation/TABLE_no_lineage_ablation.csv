@@ -1,0 +1,7 @@
+Attack,"Provenance, full (\%)","Provenance, no lineage (\%)","Traceability, full (\%)","Traceability, no lineage (\%)"
+targeted_backdoor,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00
+no_attack,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00
+free_riding,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00
+label_flip,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00
+model_poisoning,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00
+feature_noise,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00,100.00 $\pm$ 0.00,0.00 $\pm$ 0.00

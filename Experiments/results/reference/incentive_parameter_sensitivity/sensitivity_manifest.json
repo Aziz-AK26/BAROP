@@ -1,0 +1,67 @@
+{
+  "source_type": "directory",
+  "source_path": "/content/drive/MyDrive/BAROP_MLWA_revision_outputs/BAROP_FINAL_35_CONFIGS_BLOCKCHAIN_LOGGING_PARALLEL/merged_final/combined",
+  "output_dir": "/content/drive/MyDrive/BAROP_MLWA_revision_outputs/BAROP_FINAL_35_CONFIGS_BLOCKCHAIN_LOGGING_PARALLEL/merged_final/incentive_parameter_sensitivity",
+  "defaults": {
+    "Q0": 0.5,
+    "alpha": 0.9,
+    "beta": 0.3,
+    "mu": 0.05,
+    "lambda": 0.1,
+    "round_budget": 100.0,
+    "initial_stake": 100.0,
+    "minimum_stake": 20.0
+  },
+  "parameter_grids": {
+    "alpha": [
+      0.5,
+      0.7,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "beta": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.8
+    ],
+    "mu": [
+      0.0,
+      0.025,
+      0.05,
+      0.075,
+      0.1
+    ],
+    "lambda": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ]
+  },
+  "attacks": [
+    "model_poisoning",
+    "label_flip",
+    "feature_noise",
+    "free_riding",
+    "targeted_backdoor"
+  ],
+  "malicious_ratio": 0.3,
+  "data_mode": "reinforced",
+  "seeds": [
+    42,
+    101,
+    123,
+    456,
+    789
+  ],
+  "configurations": 25,
+  "reward_ledger_rows": 12500,
+  "recorded_objective_violations": 0,
+  "default_replay_max_abs_error": 1.4210854715202004e-14,
+  "lambda_scope": "Empirical replay is invariant because no objective violation was recorded; lambda stress results use repeated verified protocol violations as a controlled counterfactual."
+}

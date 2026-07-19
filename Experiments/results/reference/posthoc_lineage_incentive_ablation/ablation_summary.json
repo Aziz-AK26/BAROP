@@ -1,0 +1,9 @@
+{
+  "experiment_root": "/content/drive/MyDrive/BAROP_MLWA_revision_outputs/BAROP_FINAL_35_CONFIGS_BLOCKCHAIN_LOGGING_PARALLEL/merged_final",
+  "analysis_root": "/content/drive/MyDrive/BAROP_MLWA_revision_outputs/BAROP_FINAL_35_CONFIGS_BLOCKCHAIN_LOGGING_PARALLEL/merged_final/posthoc_lineage_incentive_ablation",
+  "lineage_configurations": 35,
+  "incentive_configurations": 35,
+  "real_evm_receipts_available": false,
+  "gas_source": "analytical estimate: 200428 gas per commitCheckpoint intent",
+  "scope": "Post-hoc auditability and economic ablation using the fixed trajectories from the final 35 merged configurations."
+}

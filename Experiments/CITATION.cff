@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the BAROP manuscript."
+title: "BAROP Reproducibility"
+type: software
+authors:
+  - family-names: "Amara Korba"
+    given-names: "Abdelaziz"
+  - family-names: "Bouchiha"
+    given-names: "Mouhamed Amine"
+  - family-names: "Ghamri-Doudane"
+    given-names: "Yacine"
+year: 2026
+license: MIT
+preferred-citation:
+  type: article
+  title: "BAROP: A Blockchain-Auditable and Adversary-Resilient On-Chain Peer-to-Peer Learning Framework for EV Charging Intrusion Detection"
+  authors:
+    - family-names: "Amara Korba"
+      given-names: "Abdelaziz"
+    - family-names: "Bouchiha"
+      given-names: "Mouhamed Amine"
+    - family-names: "Ghamri-Doudane"
+      given-names: "Yacine"
+  year: 2026
